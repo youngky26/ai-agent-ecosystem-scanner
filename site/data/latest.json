@@ -1,107 +1,13 @@
 {
-  "scan_id": 25,
-  "scanned_at": "2026-12-09T15:02:00.255402+00:00",
+  "scan_id": 26,
+  "scanned_at": "2026-12-10T16:57:38.656778+00:00",
   "count": 30,
   "repositories": [
-    {
-      "full_name": "LibreChat-AI/LibreChat",
-      "name": "LibreChat",
-      "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
-      "stars": 48024,
-      "forks": 9902,
-      "language": "TypeScript",
-      "license": "MIT",
-      "topics": [
-        "agentic-ai",
-        "ai",
-        "ai-agents",
-        "anthropic",
-        "artificial-intelligence",
-        "claude",
-        "deepseek",
-        "gemini",
-        "generative-ai",
-        "librechat",
-        "llm",
-        "llm-ui",
-        "mcp",
-        "mcp-client",
-        "multi-agent",
-        "ollama",
-        "openai",
-        "rag",
-        "self-hosted",
-        "skills"
-      ],
-      "updated_at": "2026-12-09T15:01:45Z",
-      "html_url": "https://github.com/LibreChat-AI/LibreChat",
-      "categories": [
-        "mcp",
-        "skills",
-        "plugins",
-        "memory-rag",
-        "workflows"
-      ],
-      "score": 93,
-      "score_breakdown": {
-        "popularity": 19,
-        "community": 4,
-        "freshness": 20,
-        "metadata": 15,
-        "documentation": 15,
-        "ecosystem_relevance": 20
-      },
-      "secret_findings": []
-    },
-    {
-      "full_name": "AstrBotDevs/AstrBot",
-      "name": "AstrBot",
-      "description": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨",
-      "stars": 48196,
-      "forks": 3778,
-      "language": "Python",
-      "license": "AGPL-3.0",
-      "topics": [
-        "agent",
-        "ai",
-        "astrbot",
-        "chatbot",
-        "chatgpt",
-        "discord",
-        "docker",
-        "gemini",
-        "gpt",
-        "llama",
-        "llm",
-        "mcp",
-        "openai",
-        "python",
-        "qq",
-        "qqbot",
-        "telegram"
-      ],
-      "updated_at": "2026-12-09T15:01:22Z",
-      "html_url": "https://github.com/AstrBotDevs/AstrBot",
-      "categories": [
-        "mcp",
-        "plugins"
-      ],
-      "score": 85,
-      "score_breakdown": {
-        "popularity": 19,
-        "community": 2,
-        "freshness": 20,
-        "metadata": 15,
-        "documentation": 15,
-        "ecosystem_relevance": 14
-      },
-      "secret_findings": []
-    },
     {
       "full_name": "ClickHouse/loom",
       "name": "loom",
       "description": "Shared long-term memory, document search and a code index for AI agents, linked to your code. Memories point at the files and symbols they're about and surface when an agent edits them. MCP server, Claude Code and Codex plugins, SDKs. Self-hosted on ClickHouse.",
-      "stars": 301,
+      "stars": 306,
       "forks": 68,
       "language": "Python",
       "license": "Apache-2.0",
@@ -127,7 +33,7 @@
         "self-hosted",
         "software-factory"
       ],
-      "updated_at": "2026-12-09T14:39:01Z",
+      "updated_at": "2026-12-10T14:54:00Z",
       "html_url": "https://github.com/ClickHouse/loom",
       "categories": [
         "mcp",
@@ -136,107 +42,10 @@
         "memory-rag",
         "workflows"
       ],
-      "score": 85,
-      "score_breakdown": {
-        "popularity": 10,
-        "community": 5,
-        "freshness": 20,
-        "metadata": 15,
-        "documentation": 15,
-        "ecosystem_relevance": 20
-      },
-      "secret_findings": []
-    },
-    {
-      "full_name": "axisvela/praxo-core",
-      "name": "praxo-core",
-      "description": "PRAXO-CORE (praxocore): MIT-licensed embeddable AI agent framework with policy, HITL, checkpoints, events and tool calling. Go reference and independent language SDKs with declared scope and evidence.",
-      "stars": 14,
-      "forks": 13,
-      "language": "Python",
-      "license": "MIT",
-      "topics": [
-        "agent-framework",
-        "agent-governance",
-        "agent-loop",
-        "ai-agents",
-        "ai-governance",
-        "ai-governance-framework",
-        "ai-governance-layer",
-        "checkpoint",
-        "embeddable",
-        "human-in-the-loop",
-        "llm",
-        "llm-agents",
-        "mcp",
-        "policy",
-        "policy-engine",
-        "praxo-core",
-        "praxocore",
-        "tool-calling"
-      ],
-      "updated_at": "2026-12-09T12:50:04Z",
-      "html_url": "https://github.com/axisvela/praxo-core",
-      "categories": [
-        "mcp",
-        "frameworks",
-        "memory-rag",
-        "tools",
-        "workflows"
-      ],
-      "score": 85,
-      "score_breakdown": {
-        "popularity": 5,
-        "community": 10,
-        "freshness": 20,
-        "metadata": 15,
-        "documentation": 15,
-        "ecosystem_relevance": 20
-      },
-      "secret_findings": []
-    },
-    {
-      "full_name": "framerslab/agentos",
-      "name": "agentos",
-      "description": "Open-source TypeScript AI agent framework. Agents with long-term cognitive memory, multi-agent orchestration, runtime tool forging, RAG, guardrails and voice, across 14 LLM providers through one API.",
-      "stars": 696,
-      "forks": 103,
-      "language": "TypeScript",
-      "license": "Apache-2.0",
-      "topics": [
-        "agent-framework",
-        "agent-memory",
-        "agentic-ai",
-        "ai-agent-framework",
-        "ai-agents",
-        "autonomous-agents",
-        "cognitive-memory",
-        "emergent-behavior",
-        "guardrails",
-        "hexaco",
-        "llm",
-        "llm-orchestration",
-        "long-term-memory",
-        "multi-agent",
-        "rag",
-        "runtime-tool-generation",
-        "tool-use",
-        "typescript",
-        "vector-search",
-        "voice-ai"
-      ],
-      "updated_at": "2026-12-09T11:02:34Z",
-      "html_url": "https://github.com/framerslab/agentos",
-      "categories": [
-        "skills",
-        "frameworks",
-        "memory-rag",
-        "workflows"
-      ],
       "score": 84,
       "score_breakdown": {
-        "popularity": 11,
-        "community": 3,
+        "popularity": 10,
+        "community": 4,
         "freshness": 20,
         "metadata": 15,
         "documentation": 15,
@@ -245,52 +54,27 @@
       "secret_findings": []
     },
     {
-      "full_name": "fluyeporlaweb/ai-agent-tools",
-      "name": "ai-agent-tools",
-      "description": "Curated directory of open-source AI tools for marketing and agents: MCP servers, skills, SDKs and workflows for Claude, Cursor, Windsurf and any MCP-compatible agent.",
-      "stars": 26,
-      "forks": 7,
-      "language": null,
-      "license": "MIT",
-      "topics": [
-        "agent-skills",
-        "agents",
-        "ai-agent-tools",
-        "ai-agents",
-        "artificial-intelligence",
-        "awesome-list",
-        "claude",
-        "claude-code",
-        "cursor",
-        "grok",
-        "llm",
-        "llm-tools",
-        "marketing-tools",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "open-source",
-        "rag",
-        "windsurf",
-        "x-api"
-      ],
-      "updated_at": "2026-12-09T12:33:26Z",
-      "html_url": "https://github.com/fluyeporlaweb/ai-agent-tools",
+      "full_name": "exploreomni/omni-agent-skills",
+      "name": "omni-agent-skills",
+      "description": "A collection of skill for working with Omni. These skills help AI agents understand and execute Omni workflows more effectively.",
+      "stars": 47,
+      "forks": 10,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "topics": [],
+      "updated_at": "2026-12-04T00:58:07Z",
+      "html_url": "https://github.com/exploreomni/omni-agent-skills",
       "categories": [
         "mcp",
         "skills",
-        "plugins",
-        "frameworks",
-        "memory-rag",
-        "tools",
-        "workflows"
+        "plugins"
       ],
-      "score": 81,
+      "score": 76,
       "score_breakdown": {
-        "popularity": 6,
-        "community": 5,
+        "popularity": 7,
+        "community": 4,
         "freshness": 20,
-        "metadata": 15,
+        "metadata": 10,
         "documentation": 15,
         "ecosystem_relevance": 20
       },
@@ -300,12 +84,12 @@
       "full_name": "opendatalab/Sciverse-Agent-Tools",
       "name": "Sciverse-Agent-Tools",
       "description": "Standardized tool schemas and SDKs that expose Sciverse Open Platform retrieval capabilities to LLM agents.",
-      "stars": 136,
+      "stars": 137,
       "forks": 7,
       "language": "Python",
       "license": "NOASSERTION",
       "topics": [],
-      "updated_at": "2026-11-29T12:36:06Z",
+      "updated_at": "2026-12-10T03:04:00Z",
       "html_url": "https://github.com/opendatalab/Sciverse-Agent-Tools",
       "categories": [
         "mcp",
@@ -327,31 +111,68 @@
       "secret_findings": []
     },
     {
-      "full_name": "vesviet/agent-skills",
-      "name": "agent-skills",
-      "description": "Portable AI agent harness & engineering skill pack: 195 skills, 40 roles, 25 workflows, 63 A2A/MCP JSON contracts, runtime policy/finish gates, and scoped presets for Claude Code, Antigravity, Cursor, and Codex.",
+      "full_name": "Raccoon-Office/Box-Agent",
+      "name": "Box-Agent",
+      "description": "AI agent framework with Jupyter sandbox, data analysis, MCP tools, ACP protocol, multi-provider LLM, and standalone runtime packaging",
+      "stars": 20,
+      "forks": 33,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [],
+      "updated_at": "2026-12-01T03:20:53Z",
+      "html_url": "https://github.com/Raccoon-Office/Box-Agent",
+      "categories": [
+        "mcp",
+        "frameworks"
+      ],
+      "score": 74,
+      "score_breakdown": {
+        "popularity": 5,
+        "community": 10,
+        "freshness": 20,
+        "metadata": 10,
+        "documentation": 15,
+        "ecosystem_relevance": 14
+      },
+      "secret_findings": []
+    },
+    {
+      "full_name": "urmzd/humagen-sdk",
+      "name": "humagen-sdk",
+      "description": "Go SDK, CLI and MCP server for streaming agents, tools, memory, retrieval and evaluations, with pluggable model providers and durable execution.",
       "stars": 6,
       "forks": 0,
-      "language": "Python",
+      "language": "Go",
       "license": "Apache-2.0",
       "topics": [
-        "a2a",
-        "agent-harness",
-        "agent-skills",
-        "ai-governance",
-        "antigravity",
-        "claude-code",
-        "codex",
-        "cursor",
-        "harness-engineering",
-        "mcp"
+        "ai-agents",
+        "ai-sdk",
+        "anthropic",
+        "cli",
+        "conversation-tree",
+        "durable-execution",
+        "go",
+        "knowledge-graph",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "ollama",
+        "openai",
+        "postgresql",
+        "rag",
+        "showcase",
+        "streaming",
+        "tool-use",
+        "tui",
+        "vector-search"
       ],
-      "updated_at": "2026-12-04T12:36:12Z",
-      "html_url": "https://github.com/vesviet/agent-skills",
+      "updated_at": "2026-12-08T06:15:46Z",
+      "html_url": "https://github.com/urmzd/humagen-sdk",
       "categories": [
         "mcp",
         "skills",
-        "plugins",
+        "memory-rag",
+        "tools",
         "workflows"
       ],
       "score": 73,
@@ -366,77 +187,34 @@
       "secret_findings": []
     },
     {
-      "full_name": "SafetyMP/CorpOS",
-      "name": "CorpOS",
-      "description": "Company-day simulation: firm model, work contracts, and PDP/PEP governance. Not an agent framework and not production SaaS.",
-      "stars": 2,
+      "full_name": "grayslawson/exilecore",
+      "name": "exilecore",
+      "description": "Drop-in MIT Path of Exile 2 (1.0) intelligence engine for any AI agent — 24 MCP tools, CLI, OpenAPI 3.1 REST, Claude/Hermes/OpenClaw/Grokbot plugins, Docker, Nix & Helm",
+      "stars": 0,
       "forks": 0,
       "language": "TypeScript",
-      "license": "Apache-2.0",
+      "license": "MIT",
       "topics": [
-        "agent-orchestration",
-        "ai",
-        "approval-workflow",
-        "autonomous-agents",
-        "autonomous-company",
-        "control-plane",
-        "hono",
-        "llm",
+        "ai-agent",
+        "claude-code",
+        "helm",
+        "hermes",
         "mcp",
-        "multi-agent",
-        "open-source",
-        "openrouter",
-        "policy-engine",
-        "preact",
-        "reference-architecture",
-        "simulation",
+        "openclaw",
+        "path-of-exile-2",
+        "poe2",
         "typescript"
       ],
-      "updated_at": "2026-11-22T20:23:41Z",
-      "html_url": "https://github.com/SafetyMP/CorpOS",
-      "categories": [
-        "mcp",
-        "frameworks",
-        "workflows"
-      ],
-      "score": 72,
-      "score_breakdown": {
-        "popularity": 2,
-        "community": 0,
-        "freshness": 20,
-        "metadata": 15,
-        "documentation": 15,
-        "ecosystem_relevance": 20
-      },
-      "secret_findings": []
-    },
-    {
-      "full_name": "xinmang/MarkVault",
-      "name": "MarkVault",
-      "description": "Self-hosted bookmark manager for bookmarks, tab groups, and web snapshots. Runs on a single Go binary + SQLite, with a built-in plugin system, public sharing pages, browser extensions, and REST API & MCP for AI agents.可自托管的书签管理器：书签、标签页组与网页快照集中在自己的服务器上，单个 Go 二进制加 SQLite 即可运行，内置插件体系、公开分享页、浏览器扩展，并为 AI Agent 提供 REST API 与 MCP 服务。",
-      "stars": 1,
-      "forks": 0,
-      "language": "TypeScript",
-      "license": "NOASSERTION",
-      "topics": [
-        "bookmark-manager",
-        "bookmarks",
-        "docker",
-        "mcp",
-        "plugin-system",
-        "self-hosted",
-        "tab-groups"
-      ],
-      "updated_at": "2026-12-09T02:24:38Z",
-      "html_url": "https://github.com/xinmang/MarkVault",
+      "updated_at": "2026-12-10T16:09:00Z",
+      "html_url": "https://github.com/grayslawson/exilecore",
       "categories": [
         "mcp",
         "skills",
         "plugins"
       ],
-      "score": 71,
+      "score": 70,
       "score_breakdown": {
-        "popularity": 1,
+        "popularity": 0,
         "community": 0,
         "freshness": 20,
         "metadata": 15,
@@ -446,102 +224,74 @@
       "secret_findings": []
     },
     {
-      "full_name": "Bigdata-com/bigdata-plugins-marketplace",
-      "name": "bigdata-plugins-marketplace",
-      "description": "Bigdata.com remote MCP server and plugins: licensed, cited financial data for AI agents in VS Code, Copilot, Claude, Cursor, ChatGPT and Codex.",
-      "stars": 2,
-      "forks": 3,
-      "language": "Shell",
-      "license": "NOASSERTION",
-      "topics": [],
-      "updated_at": "2026-11-12T17:44:03Z",
-      "html_url": "https://github.com/Bigdata-com/bigdata-plugins-marketplace",
-      "categories": [
-        "mcp",
-        "plugins"
-      ],
-      "score": 71,
-      "score_breakdown": {
-        "popularity": 2,
-        "community": 10,
-        "freshness": 20,
-        "metadata": 10,
-        "documentation": 15,
-        "ecosystem_relevance": 14
-      },
-      "secret_findings": []
-    },
-    {
-      "full_name": "snowy-ghost/ovenlight",
-      "name": "ovenlight",
-      "description": "Cooking up apps with AI? Serve them to the people you made them for, and no one else. Your web apps run on your own computer, stay off the public internet and open on your phone, behind Face ID or your fingerprint. Open source: the phone apps for iPhone and Android, plus a connector whose MCP server lets your agent put apps on your phone.",
-      "stars": 12,
+      "full_name": "0xkaushik-ai/ai-agent-engineering",
+      "name": "ai-agent-engineering",
+      "description": "Two free, hands-on courses taking you from junior to staff engineer in AI agents: Harness Engineering + AI Agents. Framework-free Python, labs, tests.",
+      "stars": 0,
       "forks": 0,
-      "language": "Kotlin",
-      "license": "Apache-2.0",
+      "language": "Python",
+      "license": "MIT",
       "topics": [
-        "android",
-        "claude-code",
-        "claude-code-plugin",
-        "home-assistant",
-        "homelab",
-        "ios",
-        "iphone",
-        "kotlin",
-        "mcp",
-        "mcp-server",
-        "privacy",
-        "remote-access",
-        "self-hosted",
-        "selfhosted",
-        "swift",
-        "tailscale",
-        "tsnet",
-        "vibe-coding",
-        "web-apps"
+        "agent-harness",
+        "ai-agents",
+        "claude",
+        "course",
+        "llm",
+        "prompt-engineering",
+        "rag",
+        "tutorial"
       ],
-      "updated_at": "2026-12-06T19:44:11Z",
-      "html_url": "https://github.com/snowy-ghost/ovenlight",
-      "categories": [
-        "mcp",
-        "plugins"
-      ],
-      "score": 68,
-      "score_breakdown": {
-        "popularity": 4,
-        "community": 0,
-        "freshness": 20,
-        "metadata": 15,
-        "documentation": 15,
-        "ecosystem_relevance": 14
-      },
-      "secret_findings": []
-    },
-    {
-      "full_name": "kkkqkx123/wf-agent",
-      "name": "wf-agent",
-      "description": "A modular agent framework that unifies graph-based workflow orchestration with autonomous LLM agent loops in a Rust.",
-      "stars": 1,
-      "forks": 0,
-      "language": "Rust",
-      "license": "Apache-2.0",
-      "topics": [],
-      "updated_at": "2026-11-12T16:45:08Z",
-      "html_url": "https://github.com/kkkqkx123/wf-agent",
+      "updated_at": "2026-12-10T16:36:48Z",
+      "html_url": "https://github.com/0xkaushik-ai/ai-agent-engineering",
       "categories": [
         "mcp",
         "plugins",
         "frameworks",
+        "memory-rag",
+        "tools",
         "workflows"
+      ],
+      "score": 70,
+      "score_breakdown": {
+        "popularity": 0,
+        "community": 0,
+        "freshness": 20,
+        "metadata": 15,
+        "documentation": 15,
+        "ecosystem_relevance": 20
+      },
+      "secret_findings": []
+    },
+    {
+      "full_name": "liuyejinghong/quant-field-notes",
+      "name": "quant-field-notes",
+      "description": "225 curated quant trading field notes & anti-overfitting pitfalls — structured Markdown KB with zero-dep CLI + AI agent skill",
+      "stars": 3,
+      "forks": 0,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "backtesting",
+        "knowledge-base",
+        "market-microstructure",
+        "quantitative-trading"
+      ],
+      "updated_at": "2026-12-10T16:08:03Z",
+      "html_url": "https://github.com/liuyejinghong/quant-field-notes",
+      "categories": [
+        "mcp",
+        "skills"
       ],
       "score": 66,
       "score_breakdown": {
-        "popularity": 1,
+        "popularity": 2,
         "community": 0,
         "freshness": 20,
-        "metadata": 10,
+        "metadata": 15,
         "documentation": 15,
-        "ecosystem_relevance": 20
+        "ecosystem_relevance": 14
       },
       "secret_findings": []
     },
@@ -583,125 +333,36 @@
       "secret_findings": []
     },
     {
-      "full_name": "WireCatLabs/asterisk-cli",
-      "name": "asterisk-cli",
-      "description": "Asterisk PBX CLI and MCP server for AI agents. Calls and recordings from FreePBX or plain Asterisk, transcribed on your computer and searchable by words and by meaning.",
-      "stars": 1,
+      "full_name": "4math2379/Recherches-IA-Souveraine",
+      "name": "Recherches-IA-Souveraine",
+      "description": "Sovereign AI research (in French): host generative AI and keep control of your data. 10 sourced reports, reference architectures and Terraform: Mistral on Scaleway, NVIDIA InfiniBand AI factory, Slurm GPU clusters.",
+      "stars": 0,
       "forks": 0,
-      "language": "TypeScript",
-      "license": "Apache-2.0",
+      "language": "HTML",
+      "license": "CC-BY-4.0",
       "topics": [
-        "ai-agents",
-        "asterisk",
-        "call-recording",
-        "claude-code",
-        "cli",
-        "codex",
-        "freepbx",
-        "local-first",
-        "mcp",
-        "mcp-server",
-        "nodejs",
-        "pbx",
-        "speech-to-text",
-        "typescript",
-        "voip",
-        "wirecat"
+        "ai-factory",
+        "european-cloud",
+        "french",
+        "gdpr",
+        "github-actions",
+        "ia-souveraine",
+        "infiniband",
+        "mistral",
+        "mistral-ai",
+        "nvidia",
+        "rag",
+        "rgpd",
+        "scaleway",
+        "slurm",
+        "sovereign-ai",
+        "terraform"
       ],
-      "updated_at": "2026-11-23T12:59:51Z",
-      "html_url": "https://github.com/WireCatLabs/asterisk-cli",
+      "updated_at": "2026-12-10T16:54:31Z",
+      "html_url": "https://github.com/4math2379/Recherches-IA-Souveraine",
       "categories": [
         "mcp",
-        "skills"
-      ],
-      "score": 65,
-      "score_breakdown": {
-        "popularity": 1,
-        "community": 0,
-        "freshness": 20,
-        "metadata": 15,
-        "documentation": 15,
-        "ecosystem_relevance": 14
-      },
-      "secret_findings": []
-    },
-    {
-      "full_name": "AscentGeek/ascentai-skills",
-      "name": "ascentai-skills",
-      "description": "Reusable AI agent skills for AscentAI development workflows.",
-      "stars": 0,
-      "forks": 2,
-      "language": "Python",
-      "license": "GPL-3.0",
-      "topics": [],
-      "updated_at": "2026-11-05T05:43:32Z",
-      "html_url": "https://github.com/AscentGeek/ascentai-skills",
-      "categories": [
-        "mcp",
-        "skills"
-      ],
-      "score": 65,
-      "score_breakdown": {
-        "popularity": 0,
-        "community": 10,
-        "freshness": 16,
-        "metadata": 10,
-        "documentation": 15,
-        "ecosystem_relevance": 14
-      },
-      "secret_findings": []
-    },
-    {
-      "full_name": "helloretail/helloretail-plugins",
-      "name": "helloretail-plugins",
-      "description": "Hello Retail skills and knowledge base for AI agents. Build and QA your Search, Recommendations, Pages, newsletter and email designs as drafts. Install as a Claude Code plugin.",
-      "stars": 0,
-      "forks": 0,
-      "language": "JavaScript",
-      "license": "NOASSERTION",
-      "topics": [],
-      "updated_at": "2026-11-30T11:18:53Z",
-      "html_url": "https://github.com/helloretail/helloretail-plugins",
-      "categories": [
-        "mcp",
-        "skills",
-        "plugins"
-      ],
-      "score": 65,
-      "score_breakdown": {
-        "popularity": 0,
-        "community": 0,
-        "freshness": 20,
-        "metadata": 10,
-        "documentation": 15,
-        "ecosystem_relevance": 20
-      },
-      "secret_findings": []
-    },
-    {
-      "full_name": "GameOwerMedia/social-media-bullshit-firewall",
-      "name": "social-media-bullshit-firewall",
-      "description": "Read-only fact-checking skill for any AI agent: Community-Notes-style checks of social media posts with sources, AI-generation signals as evidence, bots, spam, reposts and coordination. BULLSHIT LEVEL 0-999.",
-      "stars": 0,
-      "forks": 0,
-      "language": "Python",
-      "license": "Apache-2.0",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "claude-code",
-        "community-notes",
-        "fact-checking",
-        "mcp",
-        "misinformation",
-        "osint",
-        "social-media"
-      ],
-      "updated_at": "2026-12-09T14:06:31Z",
-      "html_url": "https://github.com/GameOwerMedia/social-media-bullshit-firewall",
-      "categories": [
-        "mcp",
-        "plugins"
+        "memory-rag"
       ],
       "score": 64,
       "score_breakdown": {
@@ -715,81 +376,60 @@
       "secret_findings": []
     },
     {
-      "full_name": "Kamolchanok-Saengtong/HydraPoT",
-      "name": "HydraPoT",
-      "description": "HydraPoT: A Configurable Multi-Agent Framework for Cost-Aware LLM-Assisted Honeypots",
-      "stars": 1,
+      "full_name": "ararahq/mcp",
+      "name": "mcp",
+      "description": "Official WhatsApp MCP server for AraraHQ: connect an AI agent to your company WhatsApp.",
+      "stars": 3,
       "forks": 0,
-      "language": "Python",
+      "language": "TypeScript",
       "license": "MIT",
-      "topics": [],
-      "updated_at": "2026-11-09T06:32:52Z",
-      "html_url": "https://github.com/Kamolchanok-Saengtong/HydraPoT",
-      "categories": [
-        "plugins",
-        "frameworks"
+      "topics": [
+        "ai",
+        "ararahq",
+        "claude",
+        "cursor",
+        "mcp",
+        "model-context-protocol",
+        "whatsapp",
+        "whatsapp-api"
       ],
-      "score": 60,
+      "updated_at": "2026-11-15T02:52:59Z",
+      "html_url": "https://github.com/ararahq/mcp",
+      "categories": [
+        "mcp"
+      ],
+      "score": 59,
       "score_breakdown": {
-        "popularity": 1,
+        "popularity": 2,
         "community": 0,
         "freshness": 20,
-        "metadata": 10,
+        "metadata": 15,
         "documentation": 15,
-        "ecosystem_relevance": 14
+        "ecosystem_relevance": 7
       },
       "secret_findings": []
     },
     {
-      "full_name": "AdrianH03/netspec-rag",
-      "name": "netspec-rag",
-      "description": "etwork engineers and students regularly consult lengthy, densely cross-referenced IETF Request for Comments (RFC) specifications where overlooking a single timer, state transition, or normative `MUST`/`SHOULD` rule leads to protocol misconfigurations.",
-      "stars": 0,
-      "forks": 0,
-      "language": null,
-      "license": null,
-      "topics": [],
-      "updated_at": "2026-12-09T14:50:57Z",
-      "html_url": "https://github.com/AdrianH03/netspec-rag",
-      "categories": [
-        "frameworks",
-        "memory-rag",
-        "workflows"
-      ],
-      "score": 60,
-      "score_breakdown": {
-        "popularity": 0,
-        "community": 0,
-        "freshness": 20,
-        "metadata": 5,
-        "documentation": 15,
-        "ecosystem_relevance": 20
-      },
-      "secret_findings": []
-    },
-    {
-      "full_name": "Aurelix-Solutions-Hub/aurelix-mcp",
-      "name": "aurelix-mcp",
-      "description": "Aurelix web data tools for AI agents: MCP configs for Claude, ChatGPT, Cursor and VS Code on Apify's hosted MCP server",
+      "full_name": "kotione/kotione-claude-plugin",
+      "name": "kotione-claude-plugin",
+      "description": "Claude plugin for KotiOne: review an AI agent before you build it. Maps the steps, tool permissions and human checkpoints, and recommends the simplest build method.",
       "stars": 0,
       "forks": 0,
       "language": null,
       "license": null,
       "topics": [
+        "agent-design",
         "ai-agents",
-        "apify",
-        "claude",
-        "cursor",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "web-scraping"
+        "claude-code",
+        "claude-plugin",
+        "human-in-the-loop",
+        "mcp"
       ],
-      "updated_at": "2026-12-06T05:01:53Z",
-      "html_url": "https://github.com/Aurelix-Solutions-Hub/aurelix-mcp",
+      "updated_at": "2026-12-10T16:33:12Z",
+      "html_url": "https://github.com/kotione/kotione-claude-plugin",
       "categories": [
         "mcp",
-        "memory-rag"
+        "plugins"
       ],
       "score": 59,
       "score_breakdown": {
@@ -803,25 +443,93 @@
       "secret_findings": []
     },
     {
-      "full_name": "debopamghosh12/whymatch",
-      "name": "whymatch",
-      "description": "Job matching that explains every match with quotes from the job description, verified in code",
+      "full_name": "AlexisG0/agentloop",
+      "name": "agentloop",
+      "description": "A small, readable agent framework: typed tools, planning, memory, tracing and MCP support.",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "license": null,
+      "topics": [
+        "agent-framework",
+        "ai-agents",
+        "llm",
+        "mcp",
+        "python",
+        "tool-calling"
+      ],
+      "updated_at": "2026-12-07T08:44:17Z",
+      "html_url": "https://github.com/AlexisG0/agentloop",
+      "categories": [
+        "mcp",
+        "frameworks"
+      ],
+      "score": 59,
+      "score_breakdown": {
+        "popularity": 0,
+        "community": 0,
+        "freshness": 20,
+        "metadata": 10,
+        "documentation": 15,
+        "ecosystem_relevance": 14
+      },
+      "secret_findings": []
+    },
+    {
+      "full_name": "GrantVoytovich/fantasy-gm-mcp",
+      "name": "fantasy-gm-mcp",
+      "description": "MCP server that connects Claude and other AI assistants to your Sleeper and ESPN fantasy football leagues: live projections, start/sit, trade values, waivers",
       "stars": 0,
       "forks": 0,
       "language": "Python",
       "license": "MIT",
       "topics": [
-        "fastapi",
-        "information-retrieval",
-        "llm",
-        "llm-evaluation",
-        "pgvector",
-        "rag",
-        "telegram",
-        "telegrambots"
+        "claude",
+        "espn",
+        "fantasy-football",
+        "mcp",
+        "model-context-protocol",
+        "python",
+        "sleeper"
       ],
-      "updated_at": "2026-12-09T14:07:39Z",
-      "html_url": "https://github.com/debopamghosh12/whymatch",
+      "updated_at": "2026-12-10T16:54:36Z",
+      "html_url": "https://github.com/GrantVoytovich/fantasy-gm-mcp",
+      "categories": [
+        "mcp"
+      ],
+      "score": 57,
+      "score_breakdown": {
+        "popularity": 0,
+        "community": 0,
+        "freshness": 20,
+        "metadata": 15,
+        "documentation": 15,
+        "ecosystem_relevance": 7
+      },
+      "secret_findings": []
+    },
+    {
+      "full_name": "ashok-lamichhane/ai-automation-workflows",
+      "name": "ai-automation-workflows",
+      "description": "Production-style n8n workflows and Power Automate flows: AI email triage, RAG chatbot, invoice extraction, daily digest, complaint routing — tested and validated in CI",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "ai-agents",
+        "automation",
+        "llm",
+        "low-code",
+        "microsoft-365",
+        "n8n",
+        "openai",
+        "power-automate",
+        "rag",
+        "workflow-automation"
+      ],
+      "updated_at": "2026-12-10T16:56:59Z",
+      "html_url": "https://github.com/ashok-lamichhane/ai-automation-workflows",
       "categories": [
         "memory-rag"
       ],
@@ -833,6 +541,32 @@
         "metadata": 15,
         "documentation": 15,
         "ecosystem_relevance": 7
+      },
+      "secret_findings": []
+    },
+    {
+      "full_name": "gAmUssA/coding-policy",
+      "name": "coding-policy",
+      "description": "Coding policy for Viktor Gamov's AI agents (Tessl plugin)",
+      "stars": 1,
+      "forks": 0,
+      "language": "Rust",
+      "license": null,
+      "topics": [],
+      "updated_at": "2026-12-08T10:24:00Z",
+      "html_url": "https://github.com/gAmUssA/coding-policy",
+      "categories": [
+        "skills",
+        "plugins"
+      ],
+      "score": 55,
+      "score_breakdown": {
+        "popularity": 1,
+        "community": 0,
+        "freshness": 20,
+        "metadata": 5,
+        "documentation": 15,
+        "ecosystem_relevance": 14
       },
       "secret_findings": []
     },
@@ -863,50 +597,68 @@
       "secret_findings": []
     },
     {
-      "full_name": "jagmarques/asqav-openai-agents",
-      "name": "asqav-openai-agents",
-      "description": "Asqav integration for the OpenAI Agents SDK. Block out of mandate agent tool calls at sign time and keep a verifiable record.",
-      "stars": 0,
+      "full_name": "ryemyster/capability-arbitrator",
+      "name": "capability-arbitrator",
+      "description": "The Capability Arbitrator is a \"capability-first traffic controller\" for AI agent ecosystems. Instead of loading every available tool into a single bloated agent, it dynamically decides whether a task should use a specific Model, an MCP server, an Agent Skill, deterministic code, or a Human-in-the-loop reviewer.",
+      "stars": 1,
       "forks": 0,
       "language": "Python",
-      "license": "NOASSERTION",
-      "topics": [
-        "ai-agents",
-        "ai-governance",
-        "audit-trail",
-        "compliance",
-        "openai-agents",
-        "python",
-        "signed-receipts",
-        "verifiable-evidence"
-      ],
-      "updated_at": "2026-11-06T09:42:29Z",
-      "html_url": "https://github.com/jagmarques/asqav-openai-agents",
+      "license": null,
+      "topics": [],
+      "updated_at": "2026-08-31T18:59:39Z",
+      "html_url": "https://github.com/ryemyster/capability-arbitrator",
       "categories": [
-        "tools"
+        "mcp",
+        "skills",
+        "frameworks"
       ],
       "score": 53,
       "score_breakdown": {
-        "popularity": 0,
+        "popularity": 1,
         "community": 0,
-        "freshness": 16,
-        "metadata": 15,
+        "freshness": 12,
+        "metadata": 5,
+        "documentation": 15,
+        "ecosystem_relevance": 20
+      },
+      "secret_findings": []
+    },
+    {
+      "full_name": "ojinai/videosdk-plugins-ojin",
+      "name": "videosdk-plugins-ojin",
+      "description": "Ojin avatar plugin for VideoSDK AI Agents",
+      "stars": 1,
+      "forks": 0,
+      "language": "Python",
+      "license": "BSD-2-Clause",
+      "topics": [],
+      "updated_at": "2026-12-07T14:49:28Z",
+      "html_url": "https://github.com/ojinai/videosdk-plugins-ojin",
+      "categories": [
+        "plugins"
+      ],
+      "score": 53,
+      "score_breakdown": {
+        "popularity": 1,
+        "community": 0,
+        "freshness": 20,
+        "metadata": 10,
         "documentation": 15,
         "ecosystem_relevance": 7
       },
       "secret_findings": []
     },
     {
-      "full_name": "vitrionbv/zentria-mcp",
-      "name": "zentria-mcp",
-      "description": "Zentria MCP server — public team API for AI assistants via Model Context Protocol",
+      "full_name": "vigneshv1cky/pi-bridge",
+      "name": "pi-bridge",
+      "description": "MCP server + Chrome extension: an AI agent browses your signed-in Chrome in its own window, without taking focus",
       "stars": 0,
       "forks": 0,
-      "language": "TypeScript",
+      "language": "JavaScript",
       "license": "MIT",
       "topics": [],
-      "updated_at": "2026-11-09T08:50:12Z",
-      "html_url": "https://github.com/vitrionbv/zentria-mcp",
+      "updated_at": "2026-12-08T14:14:48Z",
+      "html_url": "https://github.com/vigneshv1cky/pi-bridge",
       "categories": [
         "mcp"
       ],
@@ -922,70 +674,114 @@
       "secret_findings": []
     },
     {
-      "full_name": "yauritux/yauri-agent-weaver",
-      "name": "yauri-agent-weaver",
-      "description": "A curated, open-source collection of AI agent skills crafted for scalable software architecture",
+      "full_name": "Jiancitan/FPT-Admission-RAG-Chatbot",
+      "name": "FPT-Admission-RAG-Chatbot",
+      "description": "Vietnamese FPT University admission chatbot built with RAG, vector search, CrossEncoder reranking, and Qwen2.5-1.5B-Instruct for grounded responses",
       "stars": 0,
       "forks": 0,
-      "language": null,
+      "language": "Python",
       "license": null,
       "topics": [],
-      "updated_at": "2026-12-09T14:54:17Z",
-      "html_url": "https://github.com/yauritux/yauri-agent-weaver",
+      "updated_at": "2026-08-30T15:03:28Z",
+      "html_url": "https://github.com/Jiancitan/FPT-Admission-RAG-Chatbot",
       "categories": [
-        "skills",
+        "frameworks",
+        "memory-rag",
         "workflows"
       ],
-      "score": 49,
+      "score": 52,
       "score_breakdown": {
         "popularity": 0,
         "community": 0,
-        "freshness": 20,
+        "freshness": 12,
         "metadata": 5,
-        "documentation": 10,
-        "ecosystem_relevance": 14
+        "documentation": 15,
+        "ecosystem_relevance": 20
       },
       "secret_findings": []
     },
     {
-      "full_name": "alphonshhhomenicmtu/ai-engineering-portfolio",
-      "name": "ai-engineering-portfolio",
-      "description": "Interactive AI engineering portfolio: n8n/Shopify automation, multi-tenant citation RAG, MCP document intelligence, and resilient ETL pipelines",
-      "stars": 0,
+      "full_name": "CentipedeIntrigue/opencode-coding-agent-toolkit",
+      "name": "opencode-coding-agent-toolkit",
+      "description": "OpenCode Coding Agent Toolkit refers to an MIT-licensed, provider-agnostic AI coding agent—spanning a TUI/CLI, desktop app, IDE integration, SDK, MCP servers, and custom plugins—that runs local or cloud LLMs with LSP diagnostics, Git rollbacks, and multi-session workflows.",
+      "stars": 1,
       "forks": 0,
-      "language": "JavaScript",
-      "license": null,
-      "topics": [],
-      "updated_at": "2026-12-07T10:55:39Z",
-      "html_url": "https://github.com/alphonshhhomenicmtu/ai-engineering-portfolio",
+      "language": "Go",
+      "license": "NOASSERTION",
+      "topics": [
+        "antigravity-skills",
+        "business-knowledge",
+        "claude-code",
+        "claude-skills",
+        "codebase-analysis",
+        "codex",
+        "codex-skills",
+        "developer-tools-ai-agent",
+        "gemini-cli-skills",
+        "karpathy-llm-wiki",
+        "knowledge-base",
+        "knowledge-graph",
+        "memory",
+        "opencode-skills",
+        "pi-agent",
+        "understandcode",
+        "vibe-coding"
+      ],
+      "updated_at": "2026-12-10T16:56:24Z",
+      "html_url": "https://github.com/CentipedeIntrigue/opencode-coding-agent-toolkit",
       "categories": [
         "mcp",
-        "memory-rag"
+        "plugins"
       ],
-      "score": 49,
+      "score": 50,
       "score_breakdown": {
-        "popularity": 0,
+        "popularity": 1,
         "community": 0,
         "freshness": 20,
-        "metadata": 5,
-        "documentation": 10,
+        "metadata": 15,
+        "documentation": 0,
         "ecosystem_relevance": 14
       },
       "secret_findings": []
     },
     {
-      "full_name": "bookout-labs/agent-skills",
-      "name": "agent-skills",
-      "description": "Reusable AI agent skills, deterministic TypeScript review/approval tools, and interactive skill blueprints",
+      "full_name": "DzzD/agent-smith",
+      "name": "agent-smith",
+      "description": "Modular and extensible framework for building AI agents, supporting OpenAI-compatible APIs, MCP, OpenAPI, skills, tools, and multi-channel communication.",
       "stars": 0,
       "forks": 0,
       "language": "JavaScript",
+      "license": "MIT",
+      "topics": [],
+      "updated_at": "2026-10-30T12:54:01Z",
+      "html_url": "https://github.com/DzzD/agent-smith",
+      "categories": [
+        "mcp"
+      ],
+      "score": 48,
+      "score_breakdown": {
+        "popularity": 0,
+        "community": 0,
+        "freshness": 16,
+        "metadata": 10,
+        "documentation": 15,
+        "ecosystem_relevance": 7
+      },
+      "secret_findings": []
+    },
+    {
+      "full_name": "nata2627/ru-fin-rag",
+      "name": "ru-fin-rag",
+      "description": "Поиск и ответ по нормативным актам Банка России: исследование качества поиска (папка retrieval) и сервис над корпусом из 1555 актов и 62 606 фрагментов",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
       "license": null,
       "topics": [],
-      "updated_at": "2026-12-09T15:01:49Z",
-      "html_url": "https://github.com/bookout-labs/agent-skills",
+      "updated_at": "2026-11-18T14:57:43Z",
+      "html_url": "https://github.com/nata2627/ru-fin-rag",
       "categories": [
-        "skills"
+        "memory-rag"
       ],
       "score": 47,
       "score_breakdown": {
@@ -999,43 +795,128 @@
       "secret_findings": []
     },
     {
-      "full_name": "Beckhoff/TwinCAT_HMI_MCP_Documentation",
-      "name": "TwinCAT_HMI_MCP_Documentation",
-      "description": "Documentation for the TwinCAT HMI MCP server: setup, user guide and a reference of all tools that let AI assistants such as TwinCAT CoAgent, GitHub Copilot and Claude Code create, edit and configure TwinCAT HMI projects.",
+      "full_name": "panxiaoyan225-sudo/Agentic_RAG_Pipeline",
+      "name": "Agentic_RAG_Pipeline",
+      "description": "A local, end-to-end agentic RAG pipeline: from organizational knowledge to evidence-grounded answers.",
       "stars": 0,
       "forks": 0,
-      "language": null,
+      "language": "Python",
       "license": null,
       "topics": [],
-      "updated_at": "2026-12-09T13:16:42Z",
-      "html_url": "https://github.com/Beckhoff/TwinCAT_HMI_MCP_Documentation",
+      "updated_at": "2026-12-04T03:02:24Z",
+      "html_url": "https://github.com/panxiaoyan225-sudo/Agentic_RAG_Pipeline",
       "categories": [
-        "mcp"
+        "memory-rag"
       ],
-      "score": 42,
+      "score": 47,
       "score_breakdown": {
         "popularity": 0,
         "community": 0,
         "freshness": 20,
         "metadata": 5,
+        "documentation": 15,
+        "ecosystem_relevance": 7
+      },
+      "secret_findings": []
+    },
+    {
+      "full_name": "torisetxd/velocity-sdk",
+      "name": "velocity-sdk",
+      "description": "Standalone Go SDK for multi-provider LLM streaming, context management, and agentic tool execution.",
+      "stars": 0,
+      "forks": 0,
+      "language": "Go",
+      "license": null,
+      "topics": [],
+      "updated_at": "2026-11-11T08:56:27Z",
+      "html_url": "https://github.com/torisetxd/velocity-sdk",
+      "categories": [
+        "mcp"
+      ],
+      "score": 47,
+      "score_breakdown": {
+        "popularity": 0,
+        "community": 0,
+        "freshness": 20,
+        "metadata": 5,
+        "documentation": 15,
+        "ecosystem_relevance": 7
+      },
+      "secret_findings": []
+    },
+    {
+      "full_name": "Chetanistaken/AgentForge",
+      "name": "AgentForge",
+      "description": "An open-source, modular AI agent orchestration platform for building, managing, and executing autonomous multi-agent workflows with intelligent planning, tool integration, persistent memory, and human-in-the-loop control.",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "topics": [],
+      "updated_at": "2026-12-10T16:52:48Z",
+      "html_url": "https://github.com/Chetanistaken/AgentForge",
+      "categories": [
+        "workflows"
+      ],
+      "score": 47,
+      "score_breakdown": {
+        "popularity": 0,
+        "community": 0,
+        "freshness": 20,
+        "metadata": 10,
         "documentation": 10,
         "ecosystem_relevance": 7
       },
       "secret_findings": []
     },
     {
-      "full_name": "sebastien-ribiere/letta-memory-lab",
-      "name": "letta-memory-lab",
-      "description": "Experimental study of agent memory and collective learning with Letta Code",
+      "full_name": "kiselkakakaka/java-agent-framework",
+      "name": "java-agent-framework",
+      "description": "Каркас AI-агента на Spring Boot: LLM-роутинг навыков, дозапросы, PostgreSQL + Liquibase XML-миграции, трейс роутинга, веб-чат",
+      "stars": 0,
+      "forks": 0,
+      "language": "Java",
+      "license": null,
+      "topics": [
+        "ai-agents",
+        "chatbot",
+        "java",
+        "liquibase",
+        "llm",
+        "maven",
+        "postgresql",
+        "rest-api",
+        "spring-boot"
+      ],
+      "updated_at": "2026-11-26T10:07:56Z",
+      "html_url": "https://github.com/kiselkakakaka/java-agent-framework",
+      "categories": [
+        "other"
+      ],
+      "score": 45,
+      "score_breakdown": {
+        "popularity": 0,
+        "community": 0,
+        "freshness": 20,
+        "metadata": 10,
+        "documentation": 15,
+        "ecosystem_relevance": 0
+      },
+      "secret_findings": []
+    },
+    {
+      "full_name": "chrismatteson/review-loop",
+      "name": "review-loop",
+      "description": "An AI Agent Skill to trigger reviews for correctness, completeness, and craft based on a user's defined standards so only quality output is returned.",
       "stars": 0,
       "forks": 0,
       "language": null,
       "license": null,
       "topics": [],
-      "updated_at": "2026-12-09T15:01:37Z",
-      "html_url": "https://github.com/sebastien-ribiere/letta-memory-lab",
+      "updated_at": "2026-12-10T16:55:52Z",
+      "html_url": "https://github.com/chrismatteson/review-loop",
       "categories": [
-        "memory-rag"
+        "skills"
       ],
       "score": 32,
       "score_breakdown": {
@@ -1045,6 +926,31 @@
         "metadata": 5,
         "documentation": 0,
         "ecosystem_relevance": 7
+      },
+      "secret_findings": []
+    },
+    {
+      "full_name": "stephen-devops/SME_Agent_Framework",
+      "name": "SME_Agent_Framework",
+      "description": "A reusable framework for building safe, auditable LLM agents for small businesses. ",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "license": null,
+      "topics": [],
+      "updated_at": "2026-12-10T16:10:53Z",
+      "html_url": "https://github.com/stephen-devops/SME_Agent_Framework",
+      "categories": [
+        "other"
+      ],
+      "score": 30,
+      "score_breakdown": {
+        "popularity": 0,
+        "community": 0,
+        "freshness": 20,
+        "metadata": 5,
+        "documentation": 5,
+        "ecosystem_relevance": 0
       },
       "secret_findings": []
     }
