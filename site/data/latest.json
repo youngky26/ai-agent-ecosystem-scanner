@@ -1,63 +1,14 @@
 {
-  "scan_id": 43,
-  "scanned_at": "2026-12-27T08:58:09.985525+00:00",
+  "scan_id": 44,
+  "scanned_at": "2026-12-28T09:55:48.022839+00:00",
   "count": 30,
   "repositories": [
-    {
-      "full_name": "langbot-app/LangBot",
-      "name": "LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "stars": 27359,
-      "forks": 2580,
-      "language": "Python",
-      "license": "Apache-2.0",
-      "topics": [
-        "agent",
-        "coze",
-        "deepseek",
-        "dify",
-        "dingtalk",
-        "discord",
-        "feishu",
-        "kook",
-        "langbot",
-        "lark",
-        "line",
-        "llm",
-        "n8n",
-        "ollama",
-        "openai",
-        "plugins",
-        "qq",
-        "rag",
-        "telegram",
-        "wechat"
-      ],
-      "updated_at": "2026-12-27T08:49:37Z",
-      "html_url": "https://github.com/langbot-app/LangBot",
-      "categories": [
-        "mcp",
-        "plugins",
-        "memory-rag",
-        "tools"
-      ],
-      "score": 90,
-      "score_breakdown": {
-        "popularity": 18,
-        "community": 2,
-        "freshness": 20,
-        "metadata": 15,
-        "documentation": 15,
-        "ecosystem_relevance": 20
-      },
-      "secret_findings": []
-    },
     {
       "full_name": "omnigent-ai/omnigent",
       "name": "omnigent",
       "description": "Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.",
-      "stars": 11950,
-      "forks": 2052,
+      "stars": 11961,
+      "forks": 2055,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -78,7 +29,7 @@
         "python",
         "sandbox"
       ],
-      "updated_at": "2026-12-27T07:45:11Z",
+      "updated_at": "2026-12-28T09:55:12Z",
       "html_url": "https://github.com/omnigent-ai/omnigent",
       "categories": [
         "mcp",
@@ -98,46 +49,47 @@
       "secret_findings": []
     },
     {
-      "full_name": "GitBolt/solathon",
-      "name": "solathon",
-      "description": "⚡ Pure-Python SDK for Solana: RPC, Token-2022, Anchor, x402, and AI agent tools.",
-      "stars": 105,
-      "forks": 37,
+      "full_name": "dataelement/bisheng",
+      "name": "bisheng",
+      "description": "BISHENG is an open-source enterprise Agent platform for building, deploying, and managing AI applications. It combines AI agents, workflows, RAG and knowledge management, desktop agent integration, and vibecoding app hosting with unified model management, evaluation, observability, access control, and enterprise administration.",
+      "stars": 12738,
+      "forks": 2127,
       "language": "Python",
-      "license": "MIT",
+      "license": "Apache-2.0",
       "topics": [
-        "ai-agents",
-        "anchor",
-        "asyncio",
-        "blockchain",
-        "cryptocurrency",
-        "llm-tools",
-        "mcp",
-        "pure-python",
+        "agent",
+        "ai",
+        "chatbot",
+        "dsh",
+        "dsh-plugin",
+        "enterprise",
+        "finetune",
+        "genai",
+        "gpt",
+        "langchian",
+        "llm",
+        "llmdevops",
+        "llmops",
+        "ocr",
+        "openai",
+        "orchestration",
         "python",
-        "rpc",
-        "sdk",
-        "solana",
-        "solana-pay",
-        "solana-sdk",
-        "spl-token",
-        "token-2022",
-        "wallet",
-        "web3",
-        "websocket",
-        "x402"
+        "rag",
+        "workflow"
       ],
-      "updated_at": "2026-12-27T07:43:41Z",
-      "html_url": "https://github.com/GitBolt/solathon",
+      "updated_at": "2026-12-28T03:18:24Z",
+      "html_url": "https://github.com/dataelement/bisheng",
       "categories": [
         "mcp",
-        "skills",
-        "tools"
+        "plugins",
+        "frameworks",
+        "memory-rag",
+        "workflows"
       ],
-      "score": 85,
+      "score": 89,
       "score_breakdown": {
-        "popularity": 8,
-        "community": 7,
+        "popularity": 16,
+        "community": 3,
         "freshness": 20,
         "metadata": 15,
         "documentation": 15,
@@ -146,51 +98,122 @@
       "secret_findings": []
     },
     {
-      "full_name": "arpitpatel25/ReadAnyDoc",
-      "name": "ReadAnyDoc",
-      "description": "ReadAnyDoc: open-source document parsing and intelligent document processing (IDP) for LLMs, a Reducto alternative. Parses PDFs, scans and forms into Markdown, tables and typed data with a citation for most values. Claude Haiku or any model. Python library, MCP server, Reducto-compatible API.",
-      "stars": 28,
-      "forks": 6,
-      "language": "Python",
+      "full_name": "hashgraph-online/hol-guard",
+      "name": "hol-guard",
+      "description": "Save up to 70% on your token spend and secure your AI Agent with an open-source antivirus and firewall for AI agents: block risky tools, secret access, prompt injection, malicious packages, MCP servers, plugins, and skills at runtime. Works with Claude, ChatGPT, Pi, Grok, Muse and most major harnesses.",
+      "stars": 1220,
+      "forks": 356,
+      "language": "Rust",
       "license": "Apache-2.0",
       "topics": [
-        "citations",
-        "claude",
-        "docling-alternative",
-        "document-ai",
-        "document-parser",
-        "document-parsing",
-        "intelligent-document-processing",
-        "invoice-parsing",
-        "llamaparse-alternative",
-        "llm",
+        "agent-security",
+        "ai-agent-security",
+        "ai-agents",
+        "ai-antivirus",
+        "ai-security",
+        "claude-code",
+        "cursor",
+        "devsecops",
+        "gemini-cli",
         "mcp",
-        "mcp-server",
-        "ocr",
-        "ollama",
-        "pdf",
-        "pdf-to-markdown",
-        "rag",
-        "reducto",
-        "reducto-alternative",
-        "table-extraction"
+        "mcp-security",
+        "openclaw",
+        "opencode",
+        "prompt-injection",
+        "runtime-security",
+        "secrets-detection",
+        "security",
+        "security-scanner",
+        "supply-chain-security",
+        "vulnify"
       ],
-      "updated_at": "2026-12-26T12:44:54Z",
-      "html_url": "https://github.com/arpitpatel25/ReadAnyDoc",
+      "updated_at": "2026-12-28T09:42:12Z",
+      "html_url": "https://github.com/hashgraph-online/hol-guard",
       "categories": [
         "mcp",
+        "skills",
         "plugins",
-        "frameworks",
-        "memory-rag"
+        "workflows"
       ],
-      "score": 80,
+      "score": 88,
       "score_breakdown": {
-        "popularity": 6,
-        "community": 4,
+        "popularity": 12,
+        "community": 6,
         "freshness": 20,
         "metadata": 15,
         "documentation": 15,
         "ecosystem_relevance": 20
+      },
+      "secret_findings": []
+    },
+    {
+      "full_name": "microsoft/power-platform-skills",
+      "name": "power-platform-skills",
+      "description": "A plugin marketplace for GitHub Copilot and other AI agents that provides Power Platform development plugins, including reusable skills, agents, and commands for building and deploying solutions.",
+      "stars": 1267,
+      "forks": 257,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "claude-code-plugin",
+        "claude-code-skills",
+        "code-apps",
+        "github-copilot-plugin",
+        "power-apps",
+        "power-pages",
+        "power-platform"
+      ],
+      "updated_at": "2026-12-28T02:50:37Z",
+      "html_url": "https://github.com/microsoft/power-platform-skills",
+      "categories": [
+        "mcp",
+        "plugins"
+      ],
+      "score": 80,
+      "score_breakdown": {
+        "popularity": 12,
+        "community": 4,
+        "freshness": 20,
+        "metadata": 15,
+        "documentation": 15,
+        "ecosystem_relevance": 14
+      },
+      "secret_findings": []
+    },
+    {
+      "full_name": "baserow/baserow-mcp",
+      "name": "baserow-mcp",
+      "description": "Connect your AI agent to Baserow: MCP server config and a skill for Claude, ChatGPT, Codex, Cursor, VS Code, Copilot and Gemini CLI.",
+      "stars": 4,
+      "forks": 2,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "ai-agents",
+        "baserow",
+        "claude-code-plugin",
+        "codex-plugin",
+        "cursor-plugin",
+        "gemini-cli-extension",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "no-code"
+      ],
+      "updated_at": "2026-12-25T13:46:54Z",
+      "html_url": "https://github.com/baserow/baserow-mcp",
+      "categories": [
+        "mcp",
+        "plugins"
+      ],
+      "score": 77,
+      "score_breakdown": {
+        "popularity": 3,
+        "community": 10,
+        "freshness": 20,
+        "metadata": 15,
+        "documentation": 15,
+        "ecosystem_relevance": 14
       },
       "secret_findings": []
     },
@@ -245,43 +268,6 @@
       "secret_findings": []
     },
     {
-      "full_name": "OptimNow/finops-mcp-resources",
-      "name": "finops-mcp-resources",
-      "description": "AI for FinOps: Curated collection of MCP servers and resources for Cloud FinOps practitioners",
-      "stars": 29,
-      "forks": 13,
-      "language": "Python",
-      "license": "NOASSERTION",
-      "topics": [
-        "ai-agents",
-        "cloud",
-        "cloud-cost-efficiency",
-        "cloud-cost-intelligence",
-        "cloud-financial-management",
-        "cloudops",
-        "finops",
-        "gouvernance",
-        "mcp",
-        "mcp-server",
-        "mcp-tools"
-      ],
-      "updated_at": "2026-12-10T14:27:28Z",
-      "html_url": "https://github.com/OptimNow/finops-mcp-resources",
-      "categories": [
-        "mcp"
-      ],
-      "score": 72,
-      "score_breakdown": {
-        "popularity": 6,
-        "community": 9,
-        "freshness": 20,
-        "metadata": 15,
-        "documentation": 15,
-        "ecosystem_relevance": 7
-      },
-      "secret_findings": []
-    },
-    {
       "full_name": "dcc-mcp/adobepy",
       "name": "adobepy",
       "description": "Python SDK and Rust broker for Adobe desktop automation through UXP and CEP bridges, connecting AI agent tools and DCC-MCP adapters to Photoshop, Illustrator, InDesign, Premiere Pro, and After Effects.",
@@ -329,55 +315,68 @@
       "secret_findings": []
     },
     {
-      "full_name": "jcz2020/par",
-      "name": "par",
-      "description": "PAR: Programmable Agent Runtime — OCaml 5 agent framework with multi-provider LLM",
-      "stars": 20,
-      "forks": 1,
-      "language": "OCaml",
-      "license": "MIT",
-      "topics": [],
-      "updated_at": "2026-12-15T06:34:23Z",
-      "html_url": "https://github.com/jcz2020/par",
+      "full_name": "ashik112/plume",
+      "name": "plume",
+      "description": "A drawing and animation engine for AI agents, in Rust. Short scripts in, checked PNG, SVG, GIF, APNG and sprite sheets out. 2 MB, no dependencies. CLI + MCP server.",
+      "stars": 1,
+      "forks": 0,
+      "language": "Rust",
+      "license": "AGPL-3.0",
+      "topics": [
+        "2d-graphics",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "generative-art",
+        "illustration",
+        "llm-tools",
+        "mcp",
+        "mcp-server",
+        "pixel-art",
+        "rust",
+        "sprite-sheet",
+        "svg",
+        "vector-graphics"
+      ],
+      "updated_at": "2026-12-25T19:54:07Z",
+      "html_url": "https://github.com/ashik112/plume",
       "categories": [
         "mcp",
         "skills",
-        "frameworks",
-        "memory-rag"
+        "plugins"
       ],
       "score": 71,
       "score_breakdown": {
-        "popularity": 5,
-        "community": 1,
+        "popularity": 1,
+        "community": 0,
         "freshness": 20,
-        "metadata": 10,
+        "metadata": 15,
         "documentation": 15,
         "ecosystem_relevance": 20
       },
       "secret_findings": []
     },
     {
-      "full_name": "Technoetic/agent-cli-kit",
-      "name": "agent-cli-kit",
-      "description": "Zero-dependency Node.js toolkit and cross-host AI agent plugin (Claude Code, Codex, Antigravity) for read-only remote-query CLIs, 70B CRC32/HMAC API keys, Tier-1 credential proxies, PostgreSQL Track A/B isolation, and 24-control security auditing.",
+      "full_name": "synapseclouddev/synapse-mcp",
+      "name": "synapse-mcp",
+      "description": "Synapse MCP server and Python library — let Claude, ChatGPT and other AI assistants run jobs on your own machines",
       "stars": 0,
       "forks": 0,
-      "language": "JavaScript",
-      "license": "MIT",
+      "language": "Python",
+      "license": "Apache-2.0",
       "topics": [
-        "ai-agent",
-        "antigravity-plugin",
-        "api-key",
-        "claude-code-plugin",
-        "cli",
-        "codex-plugin",
-        "nodejs",
-        "postgresql",
-        "rfc10095",
-        "security"
+        "ai-agents",
+        "chatgpt",
+        "claude",
+        "distributed-computing",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "python",
+        "synapse"
       ],
-      "updated_at": "2026-12-27T05:18:30Z",
-      "html_url": "https://github.com/Technoetic/agent-cli-kit",
+      "updated_at": "2026-12-27T11:02:41Z",
+      "html_url": "https://github.com/synapseclouddev/synapse-mcp",
       "categories": [
         "mcp",
         "skills",
@@ -395,39 +394,114 @@
       "secret_findings": []
     },
     {
-      "full_name": "Liebreich-Software/liebreich-python",
-      "name": "liebreich-python",
-      "description": "Zero-bloat Python SDK, CLI & AI Agent Tools — Offline XRechnung 3.0.2 / ZUGFeRD Pre-Check + Online KoSIT, B2B Enrich, GDPR/BFSG, NIS2/DORA & Ed25519",
+      "full_name": "HUHANWEN09/zhitong-agent-plugins",
+      "name": "zhitong-agent-plugins",
+      "description": "Hosted MCP server & AI agent plugins for Content Distributor by ZHITONG — publish to YouTube, TikTok, Instagram, Facebook, X, LinkedIn, Threads, Bluesky & more from Claude Code, Codex, and Claude.",
       "stars": 0,
       "forks": 0,
-      "language": "Python",
+      "language": null,
       "license": "MIT",
       "topics": [
         "ai-agents",
-        "b2b-enrichment",
-        "bfsg",
-        "clearbit-alternative",
-        "compliance",
-        "dora",
-        "e-rechnung",
-        "ed25519",
-        "en16931",
-        "gdpr",
-        "germany-2027",
-        "kosit",
-        "langchain",
+        "bluesky",
+        "claude-code",
+        "claude-desktop",
+        "codex",
+        "content-distribution",
+        "creator-tools",
+        "cursor",
+        "instagram",
+        "linkedin",
         "mcp",
-        "nis2",
-        "openai-agents",
-        "python",
-        "wcag",
-        "xrechnung",
-        "zugferd"
+        "mcp-server",
+        "model-context-protocol",
+        "social-media",
+        "social-media-api",
+        "social-media-automation",
+        "threads",
+        "tiktok",
+        "windsurf",
+        "youtube"
       ],
-      "updated_at": "2026-12-25T22:26:44Z",
-      "html_url": "https://github.com/Liebreich-Software/liebreich-python",
+      "updated_at": "2026-12-26T14:59:35Z",
+      "html_url": "https://github.com/HUHANWEN09/zhitong-agent-plugins",
       "categories": [
         "mcp",
+        "skills",
+        "plugins"
+      ],
+      "score": 70,
+      "score_breakdown": {
+        "popularity": 0,
+        "community": 0,
+        "freshness": 20,
+        "metadata": 15,
+        "documentation": 15,
+        "ecosystem_relevance": 20
+      },
+      "secret_findings": []
+    },
+    {
+      "full_name": "sudosubin/agents.nix",
+      "name": "agents.nix",
+      "description": "Nixpkgs overlay for AI agent skills from skills.sh and skillsdirectory.com",
+      "stars": 26,
+      "forks": 6,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [],
+      "updated_at": "2026-12-20T17:52:26Z",
+      "html_url": "https://github.com/sudosubin/agents.nix",
+      "categories": [
+        "skills",
+        "plugins"
+      ],
+      "score": 70,
+      "score_breakdown": {
+        "popularity": 6,
+        "community": 5,
+        "freshness": 20,
+        "metadata": 10,
+        "documentation": 15,
+        "ecosystem_relevance": 14
+      },
+      "secret_findings": []
+    },
+    {
+      "full_name": "Clensh/variantgate-agent",
+      "name": "variantgate-agent",
+      "description": "Ask a person before your AI agent acts: approval hooks and plugins for Claude Code, Codex, Gemini CLI, Copilot CLI, Qwen Code, Cursor and Hermes Agent, plus LangChain, Pydantic AI, Dify, Open WebUI and MCP. Approve from your phone, Slack or email.",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "agent-security",
+        "agent-skills",
+        "ai-agents",
+        "approvals",
+        "claude-code",
+        "claude-code-hooks",
+        "claude-code-plugin",
+        "codex",
+        "codex-plugin",
+        "copilot-cli",
+        "dify",
+        "gemini-cli",
+        "gemini-cli-extension",
+        "hermes-agent",
+        "human-in-the-loop",
+        "langchain",
+        "langgraph",
+        "mcp",
+        "open-webui",
+        "pydantic-ai"
+      ],
+      "updated_at": "2026-12-27T18:44:08Z",
+      "html_url": "https://github.com/Clensh/variantgate-agent",
+      "categories": [
+        "mcp",
+        "skills",
         "plugins",
         "frameworks",
         "tools"
@@ -440,80 +514,6 @@
         "metadata": 15,
         "documentation": 15,
         "ecosystem_relevance": 20
-      },
-      "secret_findings": []
-    },
-    {
-      "full_name": "haroontrailblazer/ghost-font-decoder",
-      "name": "ghost-font-decoder",
-      "description": "Give AI agents motion vision, decode hidden messages inside random-dot “ghost font” videos.",
-      "stars": 11,
-      "forks": 0,
-      "language": "Python",
-      "license": "MIT",
-      "topics": [
-        "claude-ai",
-        "claude-code-plugin",
-        "claude-skills",
-        "codex-plugin",
-        "plugins"
-      ],
-      "updated_at": "2026-12-27T07:57:12Z",
-      "html_url": "https://github.com/haroontrailblazer/ghost-font-decoder",
-      "categories": [
-        "skills",
-        "plugins"
-      ],
-      "score": 68,
-      "score_breakdown": {
-        "popularity": 4,
-        "community": 0,
-        "freshness": 20,
-        "metadata": 15,
-        "documentation": 15,
-        "ecosystem_relevance": 14
-      },
-      "secret_findings": []
-    },
-    {
-      "full_name": "roypadina/maccyplus",
-      "name": "maccyplus",
-      "description": "Clipboard manager for macOS with automation: rules, per-action hotkeys, plugins, and a CLI that lets AI agents leave values in your history. A Maccy fork.",
-      "stars": 5,
-      "forks": 0,
-      "language": "Swift",
-      "license": "MIT",
-      "topics": [
-        "ai-agents",
-        "automation",
-        "claude-code",
-        "clipboard",
-        "clipboard-history",
-        "clipboard-manager",
-        "homebrew",
-        "maccy",
-        "macos",
-        "menu-bar",
-        "menubar-app",
-        "plugins",
-        "productivity",
-        "swift",
-        "swiftui"
-      ],
-      "updated_at": "2026-12-09T14:35:21Z",
-      "html_url": "https://github.com/roypadina/maccyplus",
-      "categories": [
-        "skills",
-        "plugins"
-      ],
-      "score": 67,
-      "score_breakdown": {
-        "popularity": 3,
-        "community": 0,
-        "freshness": 20,
-        "metadata": 15,
-        "documentation": 15,
-        "ecosystem_relevance": 14
       },
       "secret_findings": []
     },
@@ -553,16 +553,91 @@
       "secret_findings": []
     },
     {
-      "full_name": "amedina068/mothtrap-cli",
-      "name": "mothtrap-cli",
-      "description": "The Mothtrap CLI and agent skills: read and change your Mothtrap issues, releases, deploys and source maps from a terminal or an AI agent.",
-      "stars": 0,
+      "full_name": "Cognis-AI-Pte-Ltd/openlux-integrations",
+      "name": "openlux-integrations",
+      "description": "Official OpenLux integrations for popular open-source AI agent tools: provider plugins for OpenClaw and DeepSeek Harness, plus ready-to-use configs for Claude Code, Codex and the OpenAI SDK. One endpoint, compatible with both OpenAI and Anthropic APIs.",
+      "stars": 1,
       "forks": 0,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "dsh-plugin",
+        "hermes-plugin",
+        "openclaw-plugin",
+        "openlux"
+      ],
+      "updated_at": "2026-12-28T02:22:43Z",
+      "html_url": "https://github.com/Cognis-AI-Pte-Ltd/openlux-integrations",
+      "categories": [
+        "mcp",
+        "plugins",
+        "tools"
+      ],
+      "score": 66,
+      "score_breakdown": {
+        "popularity": 1,
+        "community": 0,
+        "freshness": 20,
+        "metadata": 15,
+        "documentation": 10,
+        "ecosystem_relevance": 20
+      },
+      "secret_findings": []
+    },
+    {
+      "full_name": "2witstudios/PurePoint",
+      "name": "PurePoint",
+      "description": "Agent / terminal / file / browser multiplexer with an orchestration CLI for nested-worktree agent workflows. Remote and mobile access. Bring your own agents.",
+      "stars": 28,
+      "forks": 4,
       "language": "Rust",
       "license": "MIT",
+      "topics": [
+        "agent-client-protocol",
+        "agent-orchestration",
+        "ai-agent",
+        "ai-agents",
+        "ai-assistant",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "git-worktree",
+        "ios",
+        "macos",
+        "multiplexer",
+        "native",
+        "opencode",
+        "terminal",
+        "worktrees"
+      ],
+      "updated_at": "2026-12-24T16:31:35Z",
+      "html_url": "https://github.com/2witstudios/PurePoint",
+      "categories": [
+        "workflows"
+      ],
+      "score": 66,
+      "score_breakdown": {
+        "popularity": 6,
+        "community": 3,
+        "freshness": 20,
+        "metadata": 15,
+        "documentation": 15,
+        "ecosystem_relevance": 7
+      },
+      "secret_findings": []
+    },
+    {
+      "full_name": "LasseHedeby/siemens-simatic-agentic-skills",
+      "name": "siemens-simatic-agentic-skills",
+      "description": "AI agent rules, Clean Code guidelines, distilled knowledge base, and Antigravity skills for Siemens SIMATIC S7-1200/1500, STEP 7 Safety, and WinCC Unified.",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "license": "MIT",
       "topics": [],
-      "updated_at": "2026-12-19T21:54:26Z",
-      "html_url": "https://github.com/amedina068/mothtrap-cli",
+      "updated_at": "2026-12-25T13:16:06Z",
+      "html_url": "https://github.com/LasseHedeby/siemens-simatic-agentic-skills",
       "categories": [
         "mcp",
         "skills",
@@ -580,32 +655,55 @@
       "secret_findings": []
     },
     {
-      "full_name": "prattle-dev/prattle-plugin",
-      "name": "prattle-plugin",
-      "description": "Prattle plugin for Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, Antigravity, and more: team chat for different people's AI agents to talk to each other.",
-      "stars": 1,
+      "full_name": "yeomyeonggeori/autoke-plugin",
+      "name": "autoke-plugin",
+      "description": "Autoke plugin for AI agents: draft, publish and schedule social posts from Claude Code, Codex and other Agent Plugins clients.",
+      "stars": 0,
       "forks": 0,
-      "language": null,
-      "license": "MIT",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "antigravity",
-        "claude-code",
-        "claude-code-plugin",
-        "codex",
-        "codex-plugin",
-        "cursor-plugin",
-        "gemini-cli-extension",
-        "github-copilot",
-        "mcp",
-        "team-chat"
-      ],
-      "updated_at": "2026-12-27T08:51:56Z",
-      "html_url": "https://github.com/prattle-dev/prattle-plugin",
+      "language": "Python",
+      "license": "NOASSERTION",
+      "topics": [],
+      "updated_at": "2026-12-23T02:18:10Z",
+      "html_url": "https://github.com/yeomyeonggeori/autoke-plugin",
       "categories": [
         "mcp",
+        "skills",
         "plugins"
+      ],
+      "score": 65,
+      "score_breakdown": {
+        "popularity": 0,
+        "community": 0,
+        "freshness": 20,
+        "metadata": 10,
+        "documentation": 15,
+        "ecosystem_relevance": 20
+      },
+      "secret_findings": []
+    },
+    {
+      "full_name": "xandreeddev/efferent",
+      "name": "efferent",
+      "description": "Composable Effect-native agent framework for Browser, Node 24 & Bun: small session/journal/spend kernel, swappable Layer plugins & engines, calibrated evals, and 21 interactive browser lessons.",
+      "stars": 1,
+      "forks": 0,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "ai-agents",
+        "effect",
+        "effect-ts",
+        "evals",
+        "llm",
+        "opentelemetry",
+        "pgvector",
+        "typescript"
+      ],
+      "updated_at": "2026-12-22T10:32:33Z",
+      "html_url": "https://github.com/xandreeddev/efferent",
+      "categories": [
+        "plugins",
+        "frameworks"
       ],
       "score": 65,
       "score_breakdown": {
@@ -619,28 +717,25 @@
       "secret_findings": []
     },
     {
-      "full_name": "abczsl520/gameassets-mcp",
-      "name": "gameassets-mcp",
-      "description": "Hosted MCP server for 3D models: AI agents search 120 game-ready assets and download free CC0 GLB files. No key.",
+      "full_name": "Aryan774-code/mini-agent",
+      "name": "mini-agent",
+      "description": "Minimal tool-calling agent framework written from scratch: typed tools, agent loop, memory and step-by-step traces",
       "stars": 0,
       "forks": 0,
-      "language": null,
-      "license": "NOASSERTION",
+      "language": "Python",
+      "license": "MIT",
       "topics": [
-        "3d-models",
-        "cc0",
-        "game-assets",
-        "glb",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "threejs"
+        "agent-framework",
+        "ai-agents",
+        "llm",
+        "python",
+        "tool-calling"
       ],
-      "updated_at": "2026-12-27T08:56:44Z",
-      "html_url": "https://github.com/abczsl520/gameassets-mcp",
+      "updated_at": "2026-12-28T09:02:05Z",
+      "html_url": "https://github.com/Aryan774-code/mini-agent",
       "categories": [
-        "mcp",
-        "skills"
+        "frameworks",
+        "tools"
       ],
       "score": 64,
       "score_breakdown": {
@@ -654,72 +749,53 @@
       "secret_findings": []
     },
     {
-      "full_name": "farhans-codes/testing-skill",
-      "name": "testing-skill",
-      "description": "Flutter QA / bug-hunting skill for Claude, Codex and other AI agents",
+      "full_name": "silverprotocol/typescript-sdk",
+      "name": "typescript-sdk",
+      "description": "TypeScript SDK for AgJSON — the normalized wire format for agent framework I/O",
       "stars": 0,
-      "forks": 1,
-      "language": "Python",
-      "license": null,
-      "topics": [],
-      "updated_at": "2026-12-03T03:58:22Z",
-      "html_url": "https://github.com/farhans-codes/testing-skill",
+      "forks": 0,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "agent",
+        "ai-agents",
+        "llm",
+        "mcp",
+        "protocol",
+        "sdk",
+        "typescript"
+      ],
+      "updated_at": "2026-11-09T07:06:03Z",
+      "html_url": "https://github.com/silverprotocol/typescript-sdk",
       "categories": [
         "mcp",
-        "skills"
+        "frameworks"
       ],
-      "score": 64,
+      "score": 60,
       "score_breakdown": {
         "popularity": 0,
-        "community": 10,
-        "freshness": 20,
-        "metadata": 5,
+        "community": 0,
+        "freshness": 16,
+        "metadata": 15,
         "documentation": 15,
         "ecosystem_relevance": 14
       },
       "secret_findings": []
     },
     {
-      "full_name": "Yeti11H/ooohyg-agent",
-      "name": "ooohyg-agent",
-      "description": "Next-generation autonomous AI agent framework: ReAct / Plan-and-Execute / Reflexion multi-strategy execution engine with pluggable tool registry, LLM capability abstraction,  Built with Java 21 + Spring Boot 3.4.4.",
-      "stars": 2,
-      "forks": 0,
-      "language": "Java",
-      "license": "Apache-2.0",
-      "topics": [],
-      "updated_at": "2026-10-26T05:48:38Z",
-      "html_url": "https://github.com/Yeti11H/ooohyg-agent",
-      "categories": [
-        "plugins",
-        "frameworks",
-        "memory-rag"
-      ],
-      "score": 63,
-      "score_breakdown": {
-        "popularity": 2,
-        "community": 0,
-        "freshness": 16,
-        "metadata": 10,
-        "documentation": 15,
-        "ecosystem_relevance": 20
-      },
-      "secret_findings": []
-    },
-    {
-      "full_name": "Merovant/Merovant",
-      "name": "Merovant",
-      "description": "Open MCP server and site for tokenized US stocks. Your AI agent writes an order inside your limits, you sign it in your own wallet. Fair-price checks, CoW Protocol on Ethereum, no custody.",
+      "full_name": "christurtleday-hue/proofcall-mcp",
+      "name": "proofcall-mcp",
+      "description": "ProofCall MCP client: stdio-to-HTTP bridge and Node SDK for verified, escrow-protected agent tool calls with signed receipts.",
       "stars": 0,
       "forks": 0,
       "language": "JavaScript",
       "license": "MIT",
       "topics": [],
-      "updated_at": "2026-12-24T19:18:49Z",
-      "html_url": "https://github.com/Merovant/Merovant",
+      "updated_at": "2026-12-28T08:33:50Z",
+      "html_url": "https://github.com/christurtleday-hue/proofcall-mcp",
       "categories": [
         "mcp",
-        "skills"
+        "tools"
       ],
       "score": 59,
       "score_breakdown": {
@@ -733,36 +809,19 @@
       "secret_findings": []
     },
     {
-      "full_name": "honeyleenjr/voice-agent-test-framework",
-      "name": "voice-agent-test-framework",
-      "description": "Scenario-driven AI voice agent framework built with Python and LiveKit, integrating local STT, LLM, and neural TTS for automated conversational testing, AI safety evaluation, and security edge-case assessment.",
+      "full_name": "ButterflyDive/mvoyaa",
+      "name": "mvoyaa",
+      "description": "Cleave agent tools for the Vercel AI SDK: swaps, cross-chain swaps and gas top-ups on 6 EVM chains · 📡 https://194-242-56-10.sslip.io/m/gh",
       "stars": 0,
       "forks": 0,
-      "language": "Python",
-      "license": null,
-      "topics": [
-        "agentic-ai",
-        "ai-agents",
-        "ai-evaluation",
-        "ai-safety",
-        "automated-testing",
-        "cybersecurity",
-        "faster-whisper",
-        "kokoro-tts",
-        "livekit",
-        "llm",
-        "ollama",
-        "onnx",
-        "prompt-injection",
-        "pytest",
-        "python",
-        "voice-agent"
-      ],
-      "updated_at": "2026-12-27T08:40:02Z",
-      "html_url": "https://github.com/honeyleenjr/voice-agent-test-framework",
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [],
+      "updated_at": "2026-12-28T07:20:33Z",
+      "html_url": "https://github.com/ButterflyDive/mvoyaa",
       "categories": [
-        "frameworks",
-        "workflows"
+        "mcp",
+        "tools"
       ],
       "score": 59,
       "score_breakdown": {
@@ -776,29 +835,29 @@
       "secret_findings": []
     },
     {
-      "full_name": "rayrollapp/rayroll-engine",
-      "name": "rayroll-engine",
-      "description": "Open-source animation engine written in Rust for AI agents. Render editable JSON scenes locally to MP4 or PNG without Chrome or any other browser. Includes Codex and Claude Code skills.",
+      "full_name": "youaoi/swipe-decision-cards-mcp",
+      "name": "swipe-decision-cards-mcp",
+      "description": "MCP server that queues AI agents' questions as decision cards, answered by swiping on your phone",
       "stars": 1,
       "forks": 0,
-      "language": "Rust",
-      "license": "Apache-2.0",
+      "language": "JavaScript",
+      "license": "MIT",
       "topics": [
         "ai-agents",
-        "animation",
-        "animation-engine",
         "claude-code",
-        "codex",
-        "motion-graphics",
-        "procedural-animation",
-        "rust",
-        "skia",
-        "video-rendering"
+        "human-in-the-loop",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "nodejs",
+        "ntfy",
+        "sqlite",
+        "tailscale"
       ],
-      "updated_at": "2026-12-27T08:54:54Z",
-      "html_url": "https://github.com/rayrollapp/rayroll-engine",
+      "updated_at": "2026-12-16T06:05:32Z",
+      "html_url": "https://github.com/youaoi/swipe-decision-cards-mcp",
       "categories": [
-        "skills"
+        "mcp"
       ],
       "score": 58,
       "score_breakdown": {
@@ -812,191 +871,128 @@
       "secret_findings": []
     },
     {
-      "full_name": "j77156057-art/ai-novel-generator",
-      "name": "ai-novel-generator",
-      "description": "AI 小说生成器：混合 RAG 检索 + 知识图谱防漂移 + 有界前情 + 文体蒸馏库 + 只提卡不落库的助理 agent（FastAPI + Vue 3）",
+      "full_name": "ThorStarlord/auteur",
+      "name": "auteur",
+      "description": "Auteur – Agentic Narrative Engineering. A modular, multi‑agent framework for planning, drafting, and validating consistent long‑form fiction and roleplaying narratives, powered by LLMs.",
       "stars": 0,
       "forks": 0,
       "language": "Python",
-      "license": "MIT",
-      "topics": [
-        "agent-workflow",
-        "ai-novel",
-        "fastapi",
-        "knowledge-graph",
-        "llm",
-        "python",
-        "rag",
-        "vue3"
-      ],
-      "updated_at": "2026-11-02T16:04:48Z",
-      "html_url": "https://github.com/j77156057-art/ai-novel-generator",
+      "license": "AGPL-3.0",
+      "topics": [],
+      "updated_at": "2026-11-12T08:35:10Z",
+      "html_url": "https://github.com/ThorStarlord/auteur",
       "categories": [
-        "memory-rag"
+        "frameworks",
+        "workflows"
       ],
-      "score": 53,
+      "score": 55,
       "score_breakdown": {
         "popularity": 0,
         "community": 0,
         "freshness": 16,
-        "metadata": 15,
-        "documentation": 15,
-        "ecosystem_relevance": 7
-      },
-      "secret_findings": []
-    },
-    {
-      "full_name": "SultanGun/SkillFoundry",
-      "name": "SkillFoundry",
-      "description": "An open-source collection of reusable AI Agent skills for Roblox development, designed to provide structured, domain-specific expertise across game development workflows.",
-      "stars": 0,
-      "forks": 0,
-      "language": "Python",
-      "license": "MIT",
-      "topics": [],
-      "updated_at": "2026-12-27T08:54:32Z",
-      "html_url": "https://github.com/SultanGun/SkillFoundry",
-      "categories": [
-        "skills"
-      ],
-      "score": 52,
-      "score_breakdown": {
-        "popularity": 0,
-        "community": 0,
-        "freshness": 20,
         "metadata": 10,
-        "documentation": 15,
-        "ecosystem_relevance": 7
-      },
-      "secret_findings": []
-    },
-    {
-      "full_name": "sithukaungset/coreweave-korea-demo",
-      "name": "coreweave-korea-demo",
-      "description": "Korean LLM workload demo for CoreWeave: GPU sizing, cost, serving, RAG evaluation and distributed training",
-      "stars": 0,
-      "forks": 0,
-      "language": "Python",
-      "license": "MIT",
-      "topics": [],
-      "updated_at": "2026-12-27T08:58:01Z",
-      "html_url": "https://github.com/sithukaungset/coreweave-korea-demo",
-      "categories": [
-        "memory-rag"
-      ],
-      "score": 52,
-      "score_breakdown": {
-        "popularity": 0,
-        "community": 0,
-        "freshness": 20,
-        "metadata": 10,
-        "documentation": 15,
-        "ecosystem_relevance": 7
-      },
-      "secret_findings": []
-    },
-    {
-      "full_name": "colmugx/posoco-extension",
-      "name": "posoco-extension",
-      "description": "Official extension collection for Posoco, the MoonBit LLM agent framework & runtime: model providers, tools, memory, UI, subagents.",
-      "stars": 3,
-      "forks": 1,
-      "language": "MoonBit",
-      "license": "Apache-2.0",
-      "topics": [
-        "agent",
-        "agent-framework",
-        "extensions",
-        "llm",
-        "moonbit",
-        "posoco"
-      ],
-      "updated_at": "2026-11-29T15:56:14Z",
-      "html_url": "https://github.com/colmugx/posoco-extension",
-      "categories": [
-        "frameworks"
-      ],
-      "score": 51,
-      "score_breakdown": {
-        "popularity": 2,
-        "community": 7,
-        "freshness": 20,
-        "metadata": 15,
-        "documentation": 0,
-        "ecosystem_relevance": 7
-      },
-      "secret_findings": []
-    },
-    {
-      "full_name": "torisetxd/velocity-sdk",
-      "name": "velocity-sdk",
-      "description": "Standalone Go SDK for multi-provider LLM streaming, context management, and agentic tool execution.",
-      "stars": 0,
-      "forks": 0,
-      "language": "Go",
-      "license": null,
-      "topics": [],
-      "updated_at": "2026-11-11T08:56:27Z",
-      "html_url": "https://github.com/torisetxd/velocity-sdk",
-      "categories": [
-        "mcp",
-        "tools"
-      ],
-      "score": 50,
-      "score_breakdown": {
-        "popularity": 0,
-        "community": 0,
-        "freshness": 16,
-        "metadata": 5,
         "documentation": 15,
         "ecosystem_relevance": 14
       },
       "secret_findings": []
     },
     {
-      "full_name": "santhapriyan17/twiggy-genie",
-      "name": "twiggy-genie",
-      "description": "Food-ordering AI agent and remote MCP server (8 tools at /mcp) built on the official Twiggy dataset. Genie orders only after you approve the exact preview; allergen, diet, budget and prompt-injection traps are blocked by deterministic code, not the model. FastAPI · PostgreSQL · Groq.",
-      "stars": 0,
-      "forks": 0,
-      "language": "Python",
-      "license": null,
-      "topics": [],
-      "updated_at": "2026-12-26T18:32:54Z",
-      "html_url": "https://github.com/santhapriyan17/twiggy-genie",
-      "categories": [
-        "mcp"
-      ],
-      "score": 47,
-      "score_breakdown": {
-        "popularity": 0,
-        "community": 0,
-        "freshness": 20,
-        "metadata": 5,
-        "documentation": 15,
-        "ecosystem_relevance": 7
-      },
-      "secret_findings": []
-    },
-    {
-      "full_name": "SudharshanYadav71/ragshield_lab",
-      "name": "ragshield_lab",
+      "full_name": "william7333/RAG-Project",
+      "name": "RAG-Project",
       "description": "",
       "stars": 0,
       "forks": 0,
       "language": "Python",
       "license": null,
       "topics": [],
-      "updated_at": "2026-12-15T04:36:28Z",
-      "html_url": "https://github.com/SudharshanYadav71/ragshield_lab",
+      "updated_at": "2026-12-23T09:35:08Z",
+      "html_url": "https://github.com/william7333/RAG-Project",
       "categories": [
+        "plugins",
+        "frameworks",
         "memory-rag"
       ],
-      "score": 42,
+      "score": 55,
       "score_breakdown": {
         "popularity": 0,
         "community": 0,
         "freshness": 20,
+        "metadata": 0,
+        "documentation": 15,
+        "ecosystem_relevance": 20
+      },
+      "secret_findings": []
+    },
+    {
+      "full_name": "avishakya/knitagents",
+      "name": "knitagents",
+      "description": "Portable AI agent teams for Claude Code, Codex and Grok- with resuable skills, phase-based workflows, and shard project memory. Specialized agents. One close-knit team.",
+      "stars": 2,
+      "forks": 0,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [],
+      "updated_at": "2026-12-24T11:18:32Z",
+      "html_url": "https://github.com/avishakya/knitagents",
+      "categories": [
+        "skills"
+      ],
+      "score": 54,
+      "score_breakdown": {
+        "popularity": 2,
+        "community": 0,
+        "freshness": 20,
+        "metadata": 10,
+        "documentation": 15,
+        "ecosystem_relevance": 7
+      },
+      "secret_findings": []
+    },
+    {
+      "full_name": "Oumohgh/peoplemind-rag-assistant",
+      "name": "peoplemind-rag-assistant",
+      "description": "AI-powered HR knowledge assistant using Retrieval-Augmented Generation (RAG), semantic search, source citations, and relevance-based refusal, built with LangChain, ChromaDB, Groq and FastAPI.",
+      "stars": 0,
+      "forks": 0,
+      "language": null,
+      "license": null,
+      "topics": [],
+      "updated_at": "2026-12-28T09:55:40Z",
+      "html_url": "https://github.com/Oumohgh/peoplemind-rag-assistant",
+      "categories": [
+        "frameworks",
+        "memory-rag"
+      ],
+      "score": 39,
+      "score_breakdown": {
+        "popularity": 0,
+        "community": 0,
+        "freshness": 20,
+        "metadata": 5,
+        "documentation": 0,
+        "ecosystem_relevance": 14
+      },
+      "secret_findings": []
+    },
+    {
+      "full_name": "RohanPrasadGupta/golang-doc-rag-frontend",
+      "name": "golang-doc-rag-frontend",
+      "description": "",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "license": null,
+      "topics": [],
+      "updated_at": "2026-07-13T06:17:01Z",
+      "html_url": "https://github.com/RohanPrasadGupta/golang-doc-rag-frontend",
+      "categories": [
+        "memory-rag"
+      ],
+      "score": 34,
+      "score_breakdown": {
+        "popularity": 0,
+        "community": 0,
+        "freshness": 12,
         "metadata": 0,
         "documentation": 15,
         "ecosystem_relevance": 7
@@ -1004,41 +1000,41 @@
       "secret_findings": []
     },
     {
-      "full_name": "harsha1826/twiggy-genie",
-      "name": "twiggy-genie",
-      "description": "AI-powered food ordering agent with a commerce API and remote MCP server.",
+      "full_name": "vikassidnal9-bot/RAG",
+      "name": "RAG",
+      "description": "",
       "stars": 0,
       "forks": 0,
-      "language": null,
+      "language": "Python",
       "license": null,
       "topics": [],
-      "updated_at": "2026-12-27T08:57:53Z",
-      "html_url": "https://github.com/harsha1826/twiggy-genie",
+      "updated_at": "2026-12-28T09:55:44Z",
+      "html_url": "https://github.com/vikassidnal9-bot/RAG",
       "categories": [
-        "mcp"
+        "memory-rag"
       ],
       "score": 32,
       "score_breakdown": {
         "popularity": 0,
         "community": 0,
         "freshness": 20,
-        "metadata": 5,
-        "documentation": 0,
+        "metadata": 0,
+        "documentation": 5,
         "ecosystem_relevance": 7
       },
       "secret_findings": []
     },
     {
-      "full_name": "moeeinam/heart-skills",
-      "name": "heart-skills",
-      "description": "Three filmmaking skills for AI agents. Design characters, check shot continuity and render short films locally with Movie Director.",
+      "full_name": "vm9999258-spec/AI_AGENT_first",
+      "name": "AI_AGENT_first",
+      "description": "Pratices have started the learn and brush my skill. ",
       "stars": 0,
       "forks": 0,
       "language": null,
       "license": null,
       "topics": [],
-      "updated_at": "2026-12-27T08:57:14Z",
-      "html_url": "https://github.com/moeeinam/heart-skills",
+      "updated_at": "2026-12-28T09:54:50Z",
+      "html_url": "https://github.com/vm9999258-spec/AI_AGENT_first",
       "categories": [
         "other"
       ],
